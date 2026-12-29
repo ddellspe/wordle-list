@@ -2047,3 +2047,4 @@
 "chomp",
 "quaff",
 "misty",
+"swear",
